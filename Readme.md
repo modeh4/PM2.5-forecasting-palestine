@@ -15,8 +15,7 @@ https://www.mdpi.com/2673-2688/7/7/242
 
 ```
 data/
-  raw/                                 original EQA PM2.5 files and PMD meteorological files
-  processed/
+    original EQA PM2.5 files and PMD meteorological files
     weather_pm_merged_final.xlsx       merged daily dataset (366 station-days) - input of all scripts
     weather_pm_merged_QC_flags.xlsx    same data + PM2.5_QC, QC_flag, QC_note
     weather_pm_ghg_final_clean.xlsx    version used in the preparation notebooks
