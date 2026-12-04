@@ -1,0 +1,20 @@
+                                 set  nfeat  RF_MAE     sd  RF_RMSE    sd2  RF_R2  SVR_MAE  SVR_RMSE  SVR_R2
+0                         PM2.5 only      7   5.790  0.020    7.936  0.019  0.263    6.056     8.345   0.185
+1           PM2.5 + calendar/station     42   6.004  0.030    8.582  0.068  0.138    6.117     8.911   0.071
+2                PM2.5 + meteorology     49   5.896  0.025    7.931  0.041  0.264    5.971     8.425   0.170
+3                      All 12 inputs     84   6.072  0.013    8.513  0.062  0.152    6.129     8.765   0.101
+4  Meteorology + calendar (no PM2.5)     77   8.084  0.036   10.158  0.039 -0.207    7.481     9.680  -0.096
+base 6.126
+PM2.5        perm +1.028±0.366  impurity 51.4%
+Temperature  perm -0.001±0.017  impurity 3.0%
+Sunshine     perm +0.005±0.022  impurity 3.7%
+RH           perm +0.057±0.063  impurity 10.3%
+PRESS        perm -0.030±0.037  impurity 3.7%
+Rainfall     perm +0.002±0.017  impurity 2.6%
+Wind         perm -0.101±0.047  impurity 7.9%
+Year         perm +0.000±0.000  impurity 0.0%
+Month        perm +0.001±0.001  impurity 0.8%
+Day          perm -0.039±0.134  impurity 12.4%
+DayOfWeek    perm -0.172±0.062  impurity 4.0%
+Station_enc  perm -0.000±0.000  impurity 0.0%
+by day [ 6.6  6.8  8.   9.9  9.6  9.  50.2]

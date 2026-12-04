@@ -1,0 +1,20 @@
+Output of code/rerun_qc_models.py on the validated data (author's run, macOS, TensorFlow 2.x; seeds 0-4).
+Deep-learning values can differ slightly with hardware and TensorFlow version.
+
+samples: 241 41 42
+Persistence MAE 6.4000 RMSE 9.2335 R2 0.0027
+RF (check) MAE 6.07 ± 0.01 | RMSE 8.51 ± 0.06 | R2 0.15 ± 0.01 | better MAE/RMSE 5/5 of 5 | DM p abs 0.68 sq 0.54
+           NAB00003: MAE 6.60 RMSE 8.59
+           JER00005: MAE 5.59 RMSE 8.43
+XGBoost    MAE 6.70 ± 0.12 | RMSE 9.33 ± 0.13 | R2 -0.02 ± 0.03 | better MAE/RMSE 0/1 of 5 | DM p abs 0.74 sq 0.95
+           NAB00003: MAE 7.05 RMSE 9.04
+           JER00005: MAE 6.35 RMSE 9.55
+LSTM       MAE 5.69 ± 0.69 | RMSE 8.57 ± 0.32 | R2 0.14 ± 0.06 | better MAE/RMSE 4/5 of 5 | DM p abs 0.22 sq 0.46
+           NAB00003: MAE 5.58 RMSE 8.36
+           JER00005: MAE 5.24 RMSE 8.31
+GRU        MAE 5.65 ± 0.11 | RMSE 8.55 ± 0.23 | R2 0.15 ± 0.05 | better MAE/RMSE 5/5 of 5 | DM p abs 0.27 sq 0.48
+           NAB00003: MAE 5.71 RMSE 8.55
+           JER00005: MAE 5.32 RMSE 8.23
+CNN-LSTM   MAE 6.83 ± 0.50 | RMSE 9.72 ± 0.33 | R2 -0.11 ± 0.07 | better MAE/RMSE 1/1 of 5 | DM p abs 0.74 sq 0.87
+           NAB00003: MAE 6.92 RMSE 9.54
+           JER00005: MAE 6.52 RMSE 9.46

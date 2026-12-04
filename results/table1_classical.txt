@@ -1,0 +1,15 @@
+===== raw (241, 41, 42)
+Persistence        seed42 MAE 6.400 RMSE 9.234 R2 0.003 | NAB 6.47/9.21 | JER 6.34/9.26
+Linear Regression  seed42 MAE 9.398 RMSE 13.088 R2 -1.004 | DM abs t=2.07 p=0.045 sq t=1.59 p=0.119 | NAB 9.64/13.72 | JER 9.18/12.48
+Random Forest      seed42 MAE 6.840 RMSE 9.527 R2 -0.062 | seeds0-4 MAE 6.975±0.112 RMSE 9.629±0.191 R2 -0.085±0.043 | DM abs t=0.46 p=0.650 sq t=0.23 p=0.817 | NAB 7.48/9.70 | JER 6.26/9.36
+SVR                seed42 MAE 7.871 RMSE 9.450 R2 -0.045 | DM abs t=1.40 p=0.169 sq t=0.18 p=0.861 | NAB 8.51/9.74 | JER 7.29/9.18
+===== aqi (241, 41, 42)
+Persistence        seed42 MAE 6.400 RMSE 9.234 R2 0.003 | NAB 6.46/9.21 | JER 6.34/9.26
+Linear Regression  seed42 MAE 6.481 RMSE 9.198 R2 0.010 | DM abs t=0.09 p=0.929 sq t=-0.03 p=0.975 | NAB 6.55/9.23 | JER 6.42/9.17
+Random Forest      seed42 MAE 6.126 RMSE 8.572 R2 0.140 | seeds0-4 MAE 6.072±0.013 RMSE 8.513±0.062 R2 0.152±0.012 | DM abs t=-0.34 p=0.733 sq t=-0.56 p=0.581 | NAB 6.63/8.66 | JER 5.67/8.49
+SVR                seed42 MAE 6.129 RMSE 8.765 R2 0.101 | DM abs t=-0.30 p=0.769 sq t=-0.34 p=0.734 | NAB 6.47/8.88 | JER 5.82/8.66
+===== drop (240, 40, 42)
+Persistence        seed42 MAE 6.400 RMSE 9.234 R2 0.003 | NAB 6.46/9.21 | JER 6.34/9.26
+Linear Regression  seed42 MAE 6.643 RMSE 9.681 R2 -0.096 | DM abs t=0.24 p=0.809 sq t=0.34 p=0.735 | NAB 6.64/9.87 | JER 6.64/9.50
+Random Forest      seed42 MAE 6.139 RMSE 8.571 R2 0.141 | seeds0-4 MAE 6.046±0.028 RMSE 8.479±0.051 R2 0.159±0.010 | DM abs t=-0.33 p=0.745 sq t=-0.56 p=0.577 | NAB 6.62/8.65 | JER 5.70/8.49
+SVR                seed42 MAE 6.016 RMSE 8.769 R2 0.101 | DM abs t=-0.42 p=0.677 sq t=-0.34 p=0.738 | NAB 6.38/8.91 | JER 5.68/8.63
