@@ -1,0 +1,16 @@
+name: pm25-forecasting
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - openpyxl
+  - matplotlib
+  - xgboost
+  - jupyter
+  - pip
+  - pip:
+      - tensorflow>=2.16
