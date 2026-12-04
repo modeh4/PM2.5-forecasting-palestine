@@ -21,7 +21,7 @@ data/
     weather_pm_ghg_final_clean.xlsx    version used in the preparation notebooks
 notebooks/
  01_pm_preparation.ipynb
-
+ 02_merge_weather_pm.ipynb
 code/
   qc_effect_classical.py               Table 1 (classical models), shared functions
   rerun_qc_models.py                   Table 1 (XGBoost, LSTM, GRU, CNN-LSTM; needs xgboost + tensorflow)
