@@ -20,7 +20,7 @@ data/
     weather_pm_merged_QC_flags.xlsx    same data + PM2.5_QC, QC_flag, QC_note
     weather_pm_ghg_final_clean.xlsx    version used in the preparation notebooks
 notebooks/
- 01_pm_preparation.ipynb
+
  02_merge_weather_pm.ipynb
 code/
   qc_effect_classical.py               Table 1 (classical models), shared functions
